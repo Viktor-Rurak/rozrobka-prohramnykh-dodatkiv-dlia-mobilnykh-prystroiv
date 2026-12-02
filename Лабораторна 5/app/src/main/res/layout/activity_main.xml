@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Розмітка єдиного екрана (аналог index.html): що і в якому порядку показано. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        style="@style/Title"
+        android:text="Конвертер валют НБУ" />
+
+    <TextView
+        android:id="@+id/tvDate"
+        style="@style/Hint"
+        android:text="Завантаження курсів…" />
+
+    <EditText
+        android:id="@+id/etAmount"
+        style="@style/Input"
+        android:hint="Сума в гривнях"
+        android:inputType="numberDecimal"
+        android:text="100" />
+
+    <Spinner
+        android:id="@+id/spCurrency"
+        style="@style/Input" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        style="@style/Result"
+        android:text="—" />
+
+    <Button
+        android:id="@+id/btnRefresh"
+        style="@style/MainButton"
+        android:text="Оновити курси" />
+
+    <TextView
+        style="@style/Subtitle"
+        android:text="Усі курси на сьогодні" />
+
+    <!-- weight=1: список займає все місце, що залишилось -->
+    <ListView
+        android:id="@+id/lvRates"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
