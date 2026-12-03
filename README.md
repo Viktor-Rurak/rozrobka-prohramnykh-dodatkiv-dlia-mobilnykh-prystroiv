@@ -7,7 +7,7 @@
 | 1 | Таймер Помодоро (Expo / React Native) | [Лабораторна 1](./Лабораторна%201) |
 | 2 | Браузер фільмів (OMDb API, React Navigation) | [Лабораторна 2](./Лабораторна%202) |
 | 3 | Книга рецептів (Redux Toolkit, TheMealDB API, вкладки + стеки) | [Лабораторна 3](./Лабораторна%203) |
-| 4 | Погода (Flutter, Provider, Open-Meteo API) | [Лабораторна 4](./Лабораторна%204) |
+| 4 | Погода (Flutter, Open-Meteo API) | [Лабораторна 4](./Лабораторна%204) |
 | 5 | Конвертер валют НБУ (нативний Android: Kotlin + Java) | [Лабораторна 5](./Лабораторна%205) |
 
 ## Запуск
@@ -24,12 +24,12 @@ npx expo start
 
 ### Лабораторна 4 (Flutter)
 
+Код — 2 файли в `Лабораторна 4/lib`: `main.dart` (три екрани) і `weather.dart` (дані та запити до Open-Meteo).
+
 ```bash
 cd "Лабораторна 4"
 flutter pub get
-flutter run          # телефон / емулятор Android
-flutter run -d chrome
-flutter test         # 11 тестів: моделі, провайдер, головний екран
+flutter run -d chrome   # або flutter run на Android-телефоні
 ```
 
 ### Лабораторна 5 (Kotlin + Java)
