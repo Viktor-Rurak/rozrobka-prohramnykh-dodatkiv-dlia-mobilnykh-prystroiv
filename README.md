@@ -49,3 +49,5 @@ flutter run -d chrome   # або flutter run на Android-телефоні
 cd "Лабораторна 5"
 ./gradlew assembleDebug   # APK: app/build/outputs/apk/debug/app-debug.apk
 ```
+
+Запуск на емуляторі без телефона: подвійний клік по `Лабораторна 5/run-emulator.bat` (запускає емулятор, встановлює й відкриває застосунок).
