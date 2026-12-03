@@ -3,7 +3,7 @@ import { ActivityIndicator, FlatList, StyleSheet, Text, TextInput, View } from '
 import { Ionicons } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import MovieRow from '../components/MovieRow';
-import { isDemoMode, searchMovies } from '../api';
+import { searchMovies } from '../api';
 import { colors } from '../theme';
 
 const DEBOUNCE_MS = 500;
@@ -15,7 +15,7 @@ const mergeUnique = (oldList, newList) => {
 };
 
 export default function SearchScreen({ navigation }) {
-  const [query, setQuery] = useState(isDemoMode ? 'Star Wars' : '');
+  const [query, setQuery] = useState('');
   const [movies, setMovies] = useState([]);
   const [total, setTotal] = useState(0);
   const [page, setPage] = useState(1);
@@ -118,9 +118,6 @@ export default function SearchScreen({ navigation }) {
         />
       </View>
 
-      {isDemoMode && (
-        <Text style={styles.demo}>Демо-режим: додайте ключ OMDb у config.js</Text>
-      )}
       {total > 0 && (
         <Text style={styles.count}>
           Знайдено: {total} · показано {movies.length}
@@ -162,7 +159,6 @@ const styles = StyleSheet.create({
     borderColor: colors.border,
   },
   input: { flex: 1, color: colors.text, fontSize: 16, paddingVertical: 12, marginLeft: 8 },
-  demo: { color: colors.accent, fontSize: 12, marginHorizontal: 16, marginBottom: 6 },
   count: { color: colors.muted, fontSize: 13, marginHorizontal: 16, marginBottom: 6 },
   list: { paddingBottom: 24, flexGrow: 1 },
   spinner: { marginTop: 60 },

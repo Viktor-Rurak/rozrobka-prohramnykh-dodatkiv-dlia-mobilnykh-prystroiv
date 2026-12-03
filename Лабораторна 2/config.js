@@ -1,3 +1,2 @@
-// Безкоштовний ключ: https://www.omdbapi.com/apikey.aspx (приходить на e-mail).
-// Поки ключ порожній, застосунок працює на демо-даних із mockData.js.
-export const OMDB_API_KEY = '';
+// Ключ OMDb: https://www.omdbapi.com/apikey.aspx (після реєстрації активуйте його посиланням з листа)
+export const OMDB_API_KEY = '8f5b81fe';
